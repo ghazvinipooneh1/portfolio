@@ -1,0 +1,137 @@
+[
+  {
+    "company": "Holoo",
+    "role": "Product Designer",
+    "dates": "Jan 2026 – Present",
+    "duration": "11 months",
+    "location": "Tehran / On-site  |  B2B, B2C",
+    "description": "Work as a Product Designer within Holoo’s Product team, contributing to the design of multiple products and digital services across the Holoo ecosystem. Collaborate with cross-functional product teams to design B2B, B2C, and SaaS products, online services, enterprise systems, and digital platforms. Partner closely with Product Managers, engineers, and developers to translate business requirements into scalable design solutions and deliver production-ready designs through developer handoff.",
+    "groups": [
+      {
+        "title": "Holoo Online Invoice Link (PWA)",
+        "items": [
+          "Designed a B2B SaaS subscription service for digitally sharing invoices and accounting information via shareable links across Web, Mobile, and PWA; live in production and used by real paying customers, with iterative improvements driven by Matomo behavioral data and customer feedback."
+        ]
+      },
+      {
+        "title": "Holoo Hamrah Business Dashboard",
+        "items": [
+          "Designed the MVP of a mobile business dashboard giving owners a centralized, at a glance view of cash balances, payables, and receivables for faster financial decision making."
+        ]
+      },
+      {
+        "title": "Holoo Academy Redesign",
+        "items": [
+          "Redesigned the IA and course discovery flow for Holoo’s accounting/finance training platform (online + in person), simplifying selection and improving the end to end learning experience."
+        ]
+      },
+      {
+        "title": "Holoo Land",
+        "items": [
+          "Led product discovery for Holoo Land, an integrated platform unifying Holoo’s product ecosystem; translated stakeholder and user requirements into validated user flows now moving into high fidelity UI design."
+        ]
+      },
+      {
+        "title": "Holoo Support",
+        "items": [
+          "Designed a multi-channel support platform letting users resolve issues via AI chatbot, live agent chat, ticket submission, or contextual tutorial videos — currently in design phase (Phase 1 complete)."
+        ]
+      }
+    ]
+  },
+  {
+    "company": "*780# HafHashtad",
+    "role": "Product Designer",
+    "dates": "May 2024 – Aug 2025",
+    "duration": "1 year 4 months",
+    "location": "Tehran / On-site  |  Super App",
+    "description": "",
+    "groups": [
+      {
+        "title": null,
+        "items": [
+          "Contributed to the design system and shared variables alongside the Lead Chapter Designer; designed mobile recharge and bill payment flows used across the super-app.",
+          "Designed the Infrastructure & General Platform squad’s new services from scratch — personalized push notification panels, discount codes, feature flags, content management displays, and campaign systems.",
+          "Designed card to card transfer and balance management flows, including SAYAD registered cheque issuance, for the bank facing Fintech squad.",
+          "Designed payment gateway and smart panel experiences for the Payments Infrastructure & Wallets squad, improving payment management clarity.",
+          "Owned the full design process end to end — research, usability testing, content writing, and call center coordination to keep designs grounded in real user issues."
+        ]
+      }
+    ]
+  },
+  {
+    "company": "Freelance",
+    "role": "Product Designer",
+    "dates": "Sep 2025 – Nov 2025",
+    "duration": "3 months",
+    "location": "Remote  |  B2C Platform / Admin Panel",
+    "description": "",
+    "groups": [
+      {
+        "title": "Pisheh — ATS Simulation Service (project based)",
+        "items": [
+          "Designed and shipped an Applicant Tracking System simulation for the HR departments of Kaleh and Ariya Toy Company, branded Pisheh at the client’s request.",
+          "Designed an AI powered admin panel that evaluates, analyzes, and screens resumes, streamlining recruitment and talent assessment workflows."
+        ]
+      },
+      {
+        "title": "TIKKA — Language Learning Website Redesign",
+        "items": [
+          "Led the UX and visual structure redesign of TIKA Language Learning’s website (a Torfeh Negar Holding subsidiary), Tehran."
+        ]
+      }
+    ]
+  },
+  {
+    "company": "Nodemon",
+    "role": "UI/UX Designer",
+    "dates": "Jul 2022 – Apr 2024",
+    "duration": "1 year 10 months",
+    "location": "US, Australia / Remote  |  Healthcare, SaaS, Crypto, Dashboards",
+    "description": "",
+    "groups": [
+      {
+        "title": null,
+        "items": [
+          "Gaming & Automotive: designed UI/UX for gaming platforms and automotive systems.",
+          "AI & Job Search: developed AI driven solutions and improved UX for job-search platforms.",
+          "Cryptocurrency & Auctions: designed interfaces for cryptocurrency and auction platforms.",
+          "Educational Websites: designed user-friendly platforms with integrated dashboards and smart super admin/editor tools.",
+          "Delivered every project with a fully responsive approach for a consistent experience across devices."
+        ]
+      }
+    ]
+  },
+  {
+    "company": "Stack Team",
+    "role": "UI/UX Designer",
+    "dates": "Mar 2022 – Jun 2022",
+    "duration": "4 months",
+    "location": "Tehran / On-site  |  SaaS & IT Platform",
+    "description": "",
+    "groups": [
+      {
+        "title": null,
+        "items": [
+          "Designed for Stack Team’s project based IT/SaaS engagements while receiving hands on UX mentorship from a product designer at Bank of the Future."
+        ]
+      }
+    ]
+  },
+  {
+    "company": "Freelance",
+    "role": "UI/UX Designer",
+    "dates": "Aug 2021 – Feb 2022",
+    "duration": "7 months",
+    "location": "Remote  |  B2C Platform",
+    "description": "",
+    "groups": [
+      {
+        "title": null,
+        "items": [
+          "Designed and optimized user experiences for music, Ecommerce, and online booking platforms to increase engagement, satisfaction, and retention."
+        ]
+      }
+    ]
+  }
+]

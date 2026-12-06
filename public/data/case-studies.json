@@ -1,0 +1,601 @@
+{
+  "caseStudies": [
+    {
+      "id": "card-to-card",
+      "title": "Card-to-Card Transfers",
+      "company": "*780# HafHashtad",
+      "tags": [
+        "Fintech"
+      ],
+      "metadata": "*780# HafHashtad · Fintech",
+      "status": "",
+      "description": "",
+      "paragraphs": [],
+      "screens": [
+        {
+          "image": "assets/card-transfer-study-01.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "image": "assets/card-transfer-study-02.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/card-transfer-study-03.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/card-transfer-study-04.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/card-transfer-study-05.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/card-transfer-study-06.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/card-transfer-study-07.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/card-transfer-study-08.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/card-transfer-study-09.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/card-transfer-study-10.webp",
+          "width": 1440,
+          "height": 869,
+          "loading": "lazy",
+          "alt": ""
+        }
+      ],
+      "action": "View case study",
+      "dialogId": "card-case-viewer",
+      "dialogLabel": "Card-to-Card Transfers case study",
+      "artworkLabel": "Original Card-to-Card Transfers case study design",
+      "cover": {
+        "image": "assets/card-transfer-study-01.webp",
+        "width": 1440,
+        "height": 1024,
+        "loading": "lazy",
+        "alt": ""
+      }
+    },
+    {
+      "id": "snapp-older-drivers",
+      "title": "Snapp: Designing for Older Drivers",
+      "company": "Snapp",
+      "tags": [
+        "Accessibility"
+      ],
+      "metadata": "Case Study · Accessibility",
+      "status": " Coming soon",
+      "description": "Instructor Marzieh Nadali led the UX process from the outset, applying a structured, principled approach to designing for older drivers.",
+      "paragraphs": [],
+      "screens": [],
+      "coverLabel": "Green Snapp case study cover",
+      "coverText": "Snapp!"
+    },
+    {
+      "id": "push-notification",
+      "title": "Push Notification Management",
+      "company": "*780# HafHashtad",
+      "tags": [
+        "Internal tools"
+      ],
+      "metadata": "*780# HafHashtad · Internal tools",
+      "status": "",
+      "description": "",
+      "paragraphs": [],
+      "screens": [
+        {
+          "image": "assets/push-notification-study-01.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "image": "assets/push-notification-study-02.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/push-notification-study-03.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/push-notification-study-04.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/push-notification-study-05.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/push-notification-study-06.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/push-notification-study-07.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/push-notification-study-08.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/push-notification-study-09.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/push-notification-study-10.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/push-notification-study-11.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/push-notification-study-12.webp",
+          "width": 1440,
+          "height": 53,
+          "loading": "lazy",
+          "alt": ""
+        }
+      ],
+      "action": "View case study",
+      "dialogId": "push-case-viewer",
+      "dialogLabel": "Push Notification Management case study",
+      "artworkLabel": "Original Push Notification Management case study design",
+      "cover": {
+        "image": "assets/push-notification-study-01.webp",
+        "width": 1440,
+        "height": 1024,
+        "loading": "lazy",
+        "alt": ""
+      }
+    },
+    {
+      "id": "tipop",
+      "title": "TipOp",
+      "company": "Nodemon",
+      "tags": [
+        "Fintech"
+      ],
+      "metadata": "Nodemon · Fintech",
+      "status": "",
+      "description": "",
+      "paragraphs": [],
+      "screens": [
+        {
+          "image": "assets/tipop-case-study-01.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "image": "assets/tipop-case-study-02.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/tipop-case-study-03.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/tipop-case-study-04.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/tipop-case-study-05.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/tipop-case-study-06.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/tipop-case-study-07.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/tipop-case-study-08.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/tipop-case-study-09.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/tipop-case-study-10.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/tipop-case-study-11.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/tipop-case-study-12.webp",
+          "width": 1440,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/tipop-case-study-13.webp",
+          "width": 1440,
+          "height": 266,
+          "loading": "lazy",
+          "alt": ""
+        }
+      ],
+      "action": "View case study",
+      "dialogId": "tipop-case-viewer",
+      "dialogLabel": "TipOp case study",
+      "artworkLabel": "Original TipOp case study design",
+      "cover": {
+        "image": "assets/tipop-case-study-01.webp",
+        "width": 1440,
+        "height": 1024,
+        "loading": "lazy",
+        "alt": ""
+      }
+    },
+    {
+      "id": "dima",
+      "title": "Dima",
+      "company": "Dima",
+      "tags": [
+        "Digital banking",
+        "Mobile app"
+      ],
+      "metadata": "Digital banking · Mobile app",
+      "status": "",
+      "description": "",
+      "paragraphs": [],
+      "screens": [
+        {
+          "image": "assets/dima-study-01.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "eager",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-02.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-03.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-04.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-05.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-06.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-07.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-08.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-09.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-10.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-11.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-12.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-13.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-14.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-15.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-16.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-17.webp",
+          "width": 1920,
+          "height": 1024,
+          "loading": "lazy",
+          "alt": ""
+        },
+        {
+          "image": "assets/dima-study-18.webp",
+          "width": 1920,
+          "height": 703,
+          "loading": "lazy",
+          "alt": ""
+        }
+      ],
+      "action": "View case study",
+      "dialogId": "dima-case-viewer",
+      "dialogLabel": "Dima case study",
+      "artworkLabel": "Original Dima case study design",
+      "cover": {
+        "image": "assets/dima-study-01.webp",
+        "width": 1920,
+        "height": 1024,
+        "loading": "lazy",
+        "alt": ""
+      }
+    }
+  ],
+  "siteCopy": {
+    "metadata.pageTitle": "Pooneh Ghazvini – Product Designer",
+    "header.aria-label-pooneh-ghazvini-back-to-top": "Pooneh Ghazvini, back to top",
+    "header.pooneh-ghazvini": "Pooneh Ghazvini",
+    "header.aria-label-main": "Main",
+    "header.about": "About",
+    "header.title": "Experience",
+    "header.projects": "Projects",
+    "header.title-2": "Case studies",
+    "header.contact": "Contact",
+    "header.href-mailto-pooneghazvini1-gmail-com": "mailto:Pooneghazvini1@gmail.com",
+    "header.aria-label-email-pooneh": "Email Pooneh",
+    "header.pooneghazvini1-gmail-com": "Pooneghazvini1@gmail.com",
+    "header.href-tel-989908096607": "tel:+989908096607",
+    "header.aria-label-call-pooneh": "Call Pooneh",
+    "header.98-990-809-6607": "+98 990 809 6607",
+    "hero.eyebrow": "Hi, I’m Pooneh",
+    "hero.title": "Product Designer",
+    "hero.alt-illustration-of-pooneh-a-smiling-designer-with": "Illustration of Pooneh, a smiling designer with long blonde hair at her laptop",
+    "hero.summary": "Product designer with 5+ years of turning vague business needs into flows people can actually use, in banking, fintech, SaaS, healthcare and gaming.",
+    "hero.see-my-work": "See my work",
+    "hero.get-in-touch": "Get in touch",
+    "hero.fintech": "Fintech",
+    "hero.b2b-saas": "B2B SaaS",
+    "hero.super-app": "Super app",
+    "hero.healthcare": "Healthcare",
+    "hero.crypto": "Crypto",
+    "hero.education": "Education",
+    "hero.gaming": "Gaming",
+    "hero.admin-panels": "Admin panels",
+    "about.title": "Professional Summary",
+    "about.summary": "User centered Product Designer with 5+ years of experience designing B2B, B2C, and SaaS products across fintech, healthcare, cryptocurrency, education, and gaming platforms. Skilled at translating ambiguous business requirements into validated user flows and production ready interfaces through end to end research, prototyping, and developer handoff. Experienced collaborating across cross functional squads (product, engineering, call center/support) to ship data informed design solutions on time and at scale.",
+    "about.aria-label-design-and-ai-tools": "Design and AI tools",
+    "about.figma": "Figma",
+    "about.claude": "Claude",
+    "about.chatgpt": "ChatGPT",
+    "about.codex": "Codex",
+    "about.google-stitch": "Google Stitch",
+    "about.google-gemini": "Google Gemini",
+    "about.google-antigravity": "Google Antigravity",
+    "experience.title": "Experience",
+    "experience.skip-to-selected-projects": "Skip to selected projects",
+    "projects.title": "Selected Projects",
+    "projects.by-company": "By company",
+    "projects.by-type": "By type",
+    "projects.note": "Additional product design work is available to discuss in an interview.",
+    "case-studies.title": "Case studies",
+    "contact.title": "Find me here",
+    "contact.href-mailto-pooneghazvini1-gmail-com": "mailto:Pooneghazvini1@gmail.com",
+    "contact.email": "Email",
+    "contact.pooneghazvini1-gmail-com": "Pooneghazvini1@gmail.com",
+    "contact.href-tel-989908096607": "tel:+989908096607",
+    "contact.phone": "Phone",
+    "contact.98-990-809-6607": "+98 990 809 6607",
+    "contact.href-https-www-linkedin-com-in-pooneh-ghazvini-6b00": "https://www.linkedin.com/in/pooneh-ghazvini-6b0066248",
+    "contact.linkedin": "LinkedIn",
+    "contact.pooneh-ghazvini": "pooneh-ghazvini",
+    "contact.href-https-www-figma-com-design-hkqlbecnvcp3bj9m8op": "https://www.figma.com/design/HkqlbECNVCp3Bj9M8oPLbX/Portfolio-Pooneh-Ghazvini2026?node-id=568-80",
+    "contact.figma-portfolio": "Figma portfolio",
+    "contact.portfolio-2026": "Portfolio 2026",
+    "card-case-viewer.aria-label-case-study-artwork": "Case study artwork",
+    "card-case-viewer.aria-label-zoom-in": "Zoom in",
+    "card-case-viewer.plus": "+",
+    "card-case-viewer.aria-label-close-case-study": "Close case study",
+    "card-case-viewer.close": "×",
+    "tipop-case-viewer.aria-label-case-study-artwork": "Case study artwork",
+    "tipop-case-viewer.aria-label-zoom-in": "Zoom in",
+    "tipop-case-viewer.plus": "+",
+    "tipop-case-viewer.aria-label-close-case-study": "Close case study",
+    "tipop-case-viewer.close": "×",
+    "dima-case-viewer.aria-label-case-study-artwork": "Case study artwork",
+    "dima-case-viewer.aria-label-zoom-in": "Zoom in",
+    "dima-case-viewer.plus": "+",
+    "dima-case-viewer.aria-label-close-case-study": "Close case study",
+    "dima-case-viewer.close": "×",
+    "push-case-viewer.aria-label-case-study-artwork": "Case study artwork",
+    "push-case-viewer.aria-label-zoom-in": "Zoom in",
+    "push-case-viewer.plus": "+",
+    "push-case-viewer.aria-label-close-case-study": "Close case study",
+    "push-case-viewer.close": "×",
+    "project-panel.aria-label-project-details": "Project details",
+    "project-panel.aria-label-close": "Close",
+    "project-panel.close": "×",
+    "mockup-viewer.aria-label-enlarged-project-mockup": "Enlarged project mockup",
+    "mockup-viewer.aria-label-zoom-in": "Zoom in",
+    "mockup-viewer.plus": "+",
+    "mockup-viewer.aria-label-close-enlarged-mockup": "Close enlarged mockup",
+    "mockup-viewer.close": "×"
+  },
+  "interfaceCopy": {
+    "all": "All",
+    "openProject": "Open ",
+    "viewScreens": "View screens",
+    "viewScreensArrow": "→",
+    "screensComingSoon": "Screens coming soon",
+    "desktop": "Desktop",
+    "mobile": "Mobile",
+    "browse": "Browse ",
+    "screens": "screens",
+    "designsSuffix": " designs",
+    "expandMockup": "Open larger mockup",
+    "scrollableDesign": "Scrollable design",
+    "designScreen": "Design screen",
+    "alternateDesign": "Alternate design",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "zoomInSymbol": "+",
+    "zoomOutSymbol": "−",
+    "expandExperienceSymbol": "+"
+  }
+}

@@ -1,0 +1,1549 @@
+[
+  {
+    "title": "Holoo Online Link",
+    "company": "Holoo",
+    "tags": [
+      "SaaS",
+      "Fintech"
+    ],
+    "status": "Live",
+    "metadata": "Holoo · B2B SaaS · Responsive web and PWA",
+    "description": "A live B2B service for sending invoices from Holoo through a shareable link, with controls for what customers see and how they respond.",
+    "paragraphs": [
+      "I designed invoice sharing and the merchant settings behind it. Businesses can configure invoice visibility, printable formats, SMS verification, payment, and receipt submission. Customers can open the invoice from their browser without installing a separate app.",
+      "I designed the subscription landing page and plan comparison. After release, customer feedback and Matomo usage data informed improvements."
+    ],
+    "covers": {
+      "desktop": {
+        "key": "ldc",
+        "image": "assets/holoo-online-link-desktop-cover.webp"
+      },
+      "mobile": {
+        "key": "imc",
+        "image": "assets/holoo-online-link-mobile-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Settings dashboard",
+        "views": [
+          {
+            "key": "dsk",
+            "device": "mon",
+            "coverKey": "idc",
+            "image": "assets/holoo-online-link-desktop-settings.webp",
+            "header": "assets/holoo-online-link-desktop-settings-header.webp",
+            "headerRatio": 0.075,
+            "sidebar": {
+              "path": "assets/holoo-online-link-desktop-settings-sidebar.webp",
+              "side": "right",
+              "ratio": 0.253125,
+              "background": "#f6f6f6"
+            }
+          },
+          {
+            "key": "mob",
+            "device": "ph",
+            "coverKey": "imc",
+            "image": "assets/holoo-online-link-mobile-settings.webp",
+            "header": "assets/holoo-online-link-mobile-settings-header.webp",
+            "headerRatio": 0.15
+          }
+        ]
+      },
+      {
+        "title": "Landing page",
+        "views": [
+          {
+            "key": "land_d",
+            "device": "mon",
+            "coverKey": "ldc",
+            "image": "assets/holoo-online-link-desktop-landing.webp",
+            "header": "assets/holoo-online-link-desktop-landing-header.webp",
+            "headerRatio": 0.09895833333333333
+          },
+          {
+            "key": "land_m",
+            "device": "ph",
+            "coverKey": "lmc",
+            "image": "assets/holoo-online-link-mobile-landing.webp",
+            "header": "assets/holoo-online-link-mobile-landing-header.webp",
+            "headerRatio": 0.1590909090909091
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Holoo Hamrah",
+    "company": "Holoo",
+    "tags": [
+      "Fintech",
+      "SaaS"
+    ],
+    "status": "MVP · Pilot",
+    "metadata": "Holoo · Mobile, web landing, Windows · Business dashboard",
+    "description": "A mobile dashboard that gives business owners a quick view of their financial position.",
+    "paragraphs": [
+      "I organized sales, cash balances, payables, receivables, and pending cheques around the questions an owner needs to answer away from their desk. Light and dark views preserve the same information hierarchy.",
+      "The desktop companion transfers data from the computer running Holoo. The landing page explains activation and connects the acquisition flow to the mobile product."
+    ],
+    "covers": {
+      "desktop": {
+        "key": "hld",
+        "image": "assets/holoo-hamrah-desktop-cover.webp"
+      },
+      "mobile": {
+        "key": "hml",
+        "image": "assets/holoo-hamrah-mobile-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Mobile dashboard · light and dark",
+        "views": [
+          {
+            "key": "hm_l",
+            "device": "ph",
+            "coverKey": "hml",
+            "image": "assets/holoo-hamrah-light-dashboard.webp",
+            "header": "assets/holoo-hamrah-light-dashboard-header.webp",
+            "headerRatio": 0.20454545454545456
+          },
+          {
+            "key": "hm_d",
+            "device": "ph",
+            "coverKey": "hmd",
+            "image": "assets/holoo-hamrah-dark-dashboard.webp",
+            "header": "assets/holoo-hamrah-dark-dashboard-header.webp",
+            "headerRatio": 0.20454545454545456
+          }
+        ]
+      },
+      {
+        "title": "Landing page",
+        "views": [
+          {
+            "key": "hl_d",
+            "device": "mon",
+            "coverKey": "hld",
+            "image": "assets/holoo-hamrah-desktop-landing.webp",
+            "header": "assets/holoo-hamrah-desktop-landing-header.webp",
+            "headerRatio": 0.078125
+          },
+          {
+            "key": "hl_m",
+            "device": "ph",
+            "coverKey": "hlm",
+            "image": "assets/holoo-hamrah-mobile-landing.webp",
+            "header": "assets/holoo-hamrah-mobile-landing-header.webp",
+            "headerRatio": 0.17045454545454544
+          }
+        ]
+      },
+      {
+        "title": "Windows app",
+        "views": [
+          {
+            "key": "wf",
+            "device": "win",
+            "coverKey": "wf",
+            "image": "assets/holoo-hamrah-windows-app.webp",
+            "header": "assets/holoo-hamrah-windows-app-header.webp",
+            "headerRatio": 0.04479166666666667
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Holoo Support",
+    "company": "Holoo",
+    "tags": [
+      "SaaS",
+      "Admin & AI"
+    ],
+    "status": "MVP · Pilot",
+    "metadata": "Holoo · Support portal · Responsive web and PWA",
+    "description": "A self-service support hub that brings AI assistance, common tasks, and specialist escalation into one experience.",
+    "paragraphs": [
+      "I designed the responsive support landing page around common needs such as recovering access, activating or renewing software, and getting product help.",
+      "The designs bring self-service content and assistance together, with routes to specialist support when a request needs follow-up."
+    ],
+    "covers": {
+      "desktop": {
+        "key": "sd",
+        "image": "assets/holoo-support-desktop-cover.webp"
+      },
+      "mobile": {
+        "key": "sm2",
+        "image": "assets/holoo-support-mobile-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Help center",
+        "views": [
+          {
+            "key": "sp_d",
+            "device": "mon",
+            "coverKey": "sd",
+            "image": "assets/holoo-support-desktop.webp",
+            "header": "assets/holoo-support-desktop-header.webp",
+            "headerRatio": 0.06666666666666667
+          },
+          {
+            "key": "sp_m",
+            "device": "ph",
+            "coverKey": "sm2",
+            "image": "assets/holoo-support-mobile.webp",
+            "header": "assets/holoo-support-mobile-header.webp",
+            "headerRatio": 0.1590909090909091,
+            "alternate": "assets/holoo-support-mobile-alternate.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Holoo Store",
+    "company": "Holoo",
+    "tags": [
+      "E-commerce",
+      "SaaS"
+    ],
+    "status": "MVP · Pilot",
+    "metadata": "Holoo · Web · Software marketplace",
+    "description": "An industry-led marketplace for Holoo software and compatible plugins.",
+    "paragraphs": [
+      "I used business type as a starting point for discovery so a shop, restaurant, or factory can narrow the catalog without knowing product names. Listings surface price and purchase actions, while a guided flow explains how to choose a product.",
+      "The storefront also introduces plugins and gives developers a route into the marketplace."
+    ],
+    "covers": {
+      "desktop": {
+        "key": "stc",
+        "image": "assets/holoo-store-desktop-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Storefront",
+        "views": [
+          {
+            "key": "st_d",
+            "device": "mon",
+            "coverKey": "stc",
+            "image": "assets/holoo-store-storefront.webp",
+            "header": "assets/holoo-store-storefront-header.webp",
+            "headerRatio": 0.07604166666666666
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Holoo Land",
+    "company": "Holoo",
+    "tags": [
+      "SaaS"
+    ],
+    "status": "MVP · Pilot",
+    "metadata": "Holoo · Ecosystem hub · Web and PWA",
+    "description": "An ecosystem hub that connects support, training, purchases, and renewals to the software a customer owns.",
+    "paragraphs": [
+      "I used the software serial as the starting point for service discovery. Customers with multiple licenses can switch context from the same entry point.",
+      "I prioritized frequently used support actions and made payment, marketplace, and learning services discoverable through a consistent navigation model."
+    ],
+    "covers": {
+      "mobile": {
+        "key": "ln1",
+        "image": "assets/holoo-land-mobile-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Serial picker",
+        "views": [
+          {
+            "key": "ln_m",
+            "device": "ph",
+            "coverKey": "ln1",
+            "image": "assets/holoo-land-serial-picker.webp",
+            "header": "assets/holoo-land-serial-picker-header.webp",
+            "headerRatio": 0.15454545454545454,
+            "alternate": "assets/holoo-land-serial-picker-alternate.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Holoo Academy",
+    "company": "Holoo",
+    "tags": [
+      "Education"
+    ],
+    "status": "MVP · Pilot",
+    "metadata": "Holoo · Web and mobile · Learning platform",
+    "description": "A course discovery and booking experience for accounting and finance training.",
+    "paragraphs": [
+      "I redesigned how learners evaluate courses and instructors across online and in-person formats. Ratings, class counts, pricing, and introductory videos sit near the booking decision.",
+      "The reservation guide, FAQs, and free consultation give learners answers at the point where they’re choosing whether to book."
+    ],
+    "covers": {
+      "desktop": {
+        "key": "acd",
+        "image": "assets/holoo-academy-desktop-cover.webp"
+      },
+      "mobile": {
+        "key": "acm",
+        "image": "assets/holoo-academy-mobile-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Course page",
+        "views": [
+          {
+            "key": "ac_d",
+            "device": "mon",
+            "coverKey": "acd",
+            "image": "assets/holoo-academy-desktop-course.webp",
+            "header": "assets/holoo-academy-desktop-course-header.webp",
+            "headerRatio": 0.078125
+          },
+          {
+            "key": "ac_m",
+            "device": "ph",
+            "coverKey": "acm",
+            "image": "assets/holoo-academy-mobile-course.webp",
+            "header": "assets/holoo-academy-mobile-course-header.webp",
+            "headerRatio": 0.15454545454545454
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Recharge and Bill Payment",
+    "company": "HafHashtad",
+    "tags": [
+      "Payment",
+      "Fintech"
+    ],
+    "status": "Super app",
+    "metadata": "*780# HafHashtad · Mobile · Fintech squad",
+    "description": "A redesign of the mobile recharge purchase and bill payment flows inside the *780# super app.",
+    "paragraphs": [
+      "I worked within the shared design system to align recharge and bill payment around a common confirmation pattern. The interface surfaces overdue bills, payment methods, discount codes, and reward points at the relevant steps.",
+      "I designed result states for successful, pending, and failed transactions so users can tell what happened and whether they need to take action."
+    ],
+    "covers": {
+      "desktop": {
+        "key": "rc_amt",
+        "image": "assets/recharge-and-bill-payment-desktop-cover.webp"
+      },
+      "mobile": {
+        "key": "rc_elec",
+        "image": "assets/recharge-and-bill-payment-mobile-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Buying a recharge",
+        "views": [
+          {
+            "key": "rc_amt",
+            "device": "ph",
+            "coverKey": "rc_amt",
+            "image": "assets/recharge-amount.webp",
+            "header": "assets/recharge-amount-header.webp",
+            "headerRatio": 0.15454545454545454
+          },
+          {
+            "key": "rc_pay",
+            "device": "ph",
+            "coverKey": "rc_pay",
+            "image": "assets/recharge-payment.webp",
+            "header": "assets/recharge-payment-header.webp",
+            "headerRatio": 0.175
+          }
+        ]
+      },
+      {
+        "title": "Paying a bill",
+        "views": [
+          {
+            "key": "rc_elec",
+            "device": "ph",
+            "coverKey": "rc_elec",
+            "image": "assets/electricity-bills.webp",
+            "header": "assets/electricity-bills-header.webp",
+            "headerRatio": 0.15454545454545454
+          },
+          {
+            "key": "rc_water",
+            "device": "ph",
+            "coverKey": "rc_water",
+            "image": "assets/water-bills.webp",
+            "header": "assets/water-bills-header.webp",
+            "headerRatio": 0.15454545454545454
+          }
+        ]
+      },
+      {
+        "title": "Every outcome has a clear message",
+        "views": [
+          {
+            "key": "rc_rev",
+            "device": "ph",
+            "coverKey": "rc_rev",
+            "image": "assets/payment-under-review.webp",
+            "header": "assets/payment-under-review-header.webp",
+            "headerRatio": 0.10454545454545454
+          },
+          {
+            "key": "rc_fail",
+            "device": "ph",
+            "coverKey": "rc_fail",
+            "image": "assets/payment-failed.webp",
+            "header": "assets/payment-failed-header.webp",
+            "headerRatio": 0.10454545454545454
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Card-to-Card and Balance Inquiry",
+    "company": "HafHashtad",
+    "tags": [
+      "Fintech",
+      "Payment"
+    ],
+    "status": "Super app",
+    "metadata": "*780# HafHashtad · Mobile · Bank-facing Fintech squad",
+    "description": "Bank-facing mobile flows for card transfers, balance checks, and shareable receipts.",
+    "paragraphs": [
+      "I designed card selection, Shaparak registration guidance, bank fee disclosure, and authorization inputs as a sequence. The balance result distinguishes withdrawable funds from the account balance and includes a timestamp.",
+      "After a transfer, users can share a receipt that makes transaction details easy to verify."
+    ],
+    "covers": {
+      "desktop": {
+        "key": "c_c2c",
+        "image": "assets/card-to-card-and-balance-inquiry-desktop-cover.webp"
+      },
+      "mobile": {
+        "key": "r_ny",
+        "image": "assets/card-to-card-and-balance-inquiry-mobile-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Balance inquiry",
+        "views": [
+          {
+            "key": "c_na",
+            "device": "ph",
+            "coverKey": "c_na",
+            "image": "assets/card-registration.webp",
+            "header": "assets/card-registration-header.webp",
+            "headerRatio": 0.14545454545454545
+          },
+          {
+            "key": "c_au",
+            "device": "ph",
+            "coverKey": "c_au",
+            "image": "assets/balance-authorization.webp",
+            "header": "assets/balance-authorization-header.webp",
+            "headerRatio": 0.14545454545454545
+          },
+          {
+            "key": "c_res",
+            "device": "ph",
+            "coverKey": "c_res",
+            "image": "assets/balance-inquiry-result.webp",
+            "header": "assets/balance-inquiry-result-header.webp",
+            "headerRatio": 0.14545454545454545
+          }
+        ]
+      },
+      {
+        "title": "Card to card",
+        "views": [
+          {
+            "key": "c_c2c",
+            "device": "ph",
+            "coverKey": "c_c2c",
+            "image": "assets/card-to-card-transfer.webp",
+            "header": "assets/card-to-card-transfer-header.webp",
+            "headerRatio": 0.14545454545454545
+          },
+          {
+            "key": "c_oth",
+            "device": "ph",
+            "coverKey": "c_oth",
+            "image": "assets/card-to-card-alternate-flow.webp",
+            "header": "assets/card-to-card-alternate-flow-header.webp",
+            "headerRatio": 0.14545454545454545
+          }
+        ]
+      },
+      {
+        "title": "Sharing a receipt, with seasonal themes",
+        "views": [
+          {
+            "key": "r_ny",
+            "device": "ph",
+            "coverKey": "r_ny",
+            "image": "assets/transfer-receipt-new-year.webp",
+            "header": "assets/transfer-receipt-new-year-header.webp",
+            "headerRatio": 0.15,
+            "alternate": "assets/transfer-receipt-new-year-alternate.webp"
+          },
+          {
+            "key": "r_txt",
+            "device": "ph",
+            "coverKey": "r_txt",
+            "image": "assets/transfer-receipt-text.webp",
+            "header": "assets/transfer-receipt-text-header.webp",
+            "headerRatio": 0.1590909090909091
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "SAYAD Cheque Services",
+    "company": "HafHashtad",
+    "tags": [
+      "Fintech"
+    ],
+    "status": "Super app",
+    "metadata": "*780# HafHashtad · Mobile · Bank-facing Fintech squad",
+    "description": "Mobile workflows for registering, reviewing, and transferring SAYAD cheques.",
+    "paragraphs": [
+      "I grouped navigation by issuer and recipient tasks, inquiry, and history. An annotated example helps users find the 16-digit ID or scan the QR code.",
+      "The transfer review shows recipients and cheque details together and gives users direct edit paths before confirmation."
+    ],
+    "covers": {
+      "desktop": {
+        "key": "sy_reg",
+        "image": "assets/sayad-cheque-services-desktop-cover.webp"
+      },
+      "mobile": {
+        "key": "sy_hub",
+        "image": "assets/sayad-cheque-services-mobile-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "From the service hub to the confirmation",
+        "views": [
+          {
+            "key": "sy_hub",
+            "device": "ph",
+            "coverKey": "sy_hub",
+            "image": "assets/sayad-services.webp",
+            "header": "assets/sayad-services-header.webp",
+            "headerRatio": 0.17954545454545454
+          },
+          {
+            "key": "sy_reg",
+            "device": "ph",
+            "coverKey": "sy_reg",
+            "image": "assets/sayad-registration.webp",
+            "header": "assets/sayad-registration-header.webp",
+            "headerRatio": 0.17954545454545454
+          },
+          {
+            "key": "sy_rev",
+            "device": "ph",
+            "coverKey": "sy_rev",
+            "image": "assets/sayad-review.webp",
+            "header": "assets/sayad-review-header.webp",
+            "headerRatio": 0.17954545454545454
+          },
+          {
+            "key": "sy_res",
+            "device": "ph",
+            "coverKey": "sy_res",
+            "image": "assets/sayad-result.webp",
+            "header": "assets/sayad-result-header.webp",
+            "headerRatio": 0.10454545454545454
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Safar Card",
+    "company": "HafHashtad",
+    "tags": [
+      "Payment",
+      "Fintech"
+    ],
+    "status": "Super app",
+    "metadata": "*780# HafHashtad · Mobile · Payments squad",
+    "description": "Travel card features in the *780# super app, covering card activation, remaining credit, and transaction history.",
+    "paragraphs": [
+      "I designed activation around the code printed on the card, then used the existing card carousel to expose balance and expiry. The first-use state explains where purchases will appear.",
+      "Once transactions exist, the history supports filtering and gives users the amount, tracking number, time, and remaining credit."
+    ],
+    "covers": {
+      "desktop": {
+        "key": "sf_card",
+        "image": "assets/safar-card-desktop-cover.webp"
+      },
+      "mobile": {
+        "key": "sf_nav",
+        "image": "assets/safar-card-mobile-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "From the menu to the first transactions",
+        "views": [
+          {
+            "key": "sf_nav",
+            "device": "ph",
+            "coverKey": "sf_nav",
+            "image": "assets/safar-card-menu.webp",
+            "header": "assets/safar-card-menu-header.webp",
+            "headerRatio": 0.175
+          },
+          {
+            "key": "sf_add",
+            "device": "ph",
+            "coverKey": "sf_add",
+            "image": "assets/safar-card-activation.webp",
+            "header": "assets/safar-card-activation-header.webp",
+            "headerRatio": 0.17954545454545454
+          },
+          {
+            "key": "sf_card",
+            "device": "ph",
+            "coverKey": "sf_card",
+            "image": "assets/safar-card-details.webp",
+            "header": "assets/safar-card-details-header.webp",
+            "headerRatio": 0.17954545454545454
+          },
+          {
+            "key": "sf_tx",
+            "device": "ph",
+            "coverKey": "sf_tx",
+            "image": "assets/safar-card-transactions.webp",
+            "header": "assets/safar-card-transactions-header.webp",
+            "headerRatio": 0.17954545454545454
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Marketing and Messaging Tools",
+    "company": "HafHashtad",
+    "tags": [
+      "Admin & AI"
+    ],
+    "status": "Infrastructure",
+    "metadata": "*780# HafHashtad · Web admin · Infrastructure squad",
+    "description": "An internal marketing and content management panel for push notifications, SMS templates, banners, and discount codes.",
+    "paragraphs": [
+      "I ran workshops with marketing stakeholders to understand recurring tasks and worked with technical teams to map the risks around outbound messages. The resulting designs organize creation, review, and monitoring into separate screens.",
+      "The tool follows a common pattern across modules: filter the list, open an item, review details and history, then make a targeted change."
+    ],
+    "covers": {
+      "desktop": {
+        "key": "mk_pc",
+        "image": "assets/marketing-and-messaging-tools-desktop-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Push · List",
+        "views": [
+          {
+            "key": "mk_pl",
+            "device": "mon",
+            "coverKey": "mk_pl_content",
+            "image": "assets/marketing-push-list.webp",
+            "header": "assets/marketing-push-list-header.webp",
+            "headerRatio": 0.03229166666666667,
+            "sidebar": {
+              "path": "assets/marketing-push-list-sidebar.webp",
+              "side": "right",
+              "ratio": 0.14479166666666668,
+              "background": "#f1f3f4"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Push · Create",
+        "views": [
+          {
+            "key": "mk_pc",
+            "device": "mon",
+            "coverKey": "mk_pc_content",
+            "image": "assets/marketing-push-create.webp",
+            "header": "assets/marketing-push-list-header.webp",
+            "headerRatio": 0.03229166666666667,
+            "sidebar": {
+              "path": "assets/marketing-push-create-sidebar.webp",
+              "side": "right",
+              "ratio": 0.14479166666666668,
+              "background": "#f1f2f6"
+            }
+          }
+        ]
+      },
+      {
+        "title": "SMS · List",
+        "views": [
+          {
+            "key": "mk_sl",
+            "device": "mon",
+            "coverKey": "mk_sl_content",
+            "image": "assets/marketing-sms-list.webp",
+            "header": "assets/marketing-sms-list-header.webp",
+            "headerRatio": 0.03229166666666667,
+            "sidebar": {
+              "path": "assets/marketing-sms-list-sidebar.webp",
+              "side": "right",
+              "ratio": 0.14479166666666668,
+              "background": "#f1f2f6"
+            }
+          }
+        ]
+      },
+      {
+        "title": "SMS · Template and history",
+        "views": [
+          {
+            "key": "mk_sc",
+            "device": "mon",
+            "coverKey": "mk_sc_content",
+            "image": "assets/marketing-sms-template-history.webp",
+            "header": "assets/marketing-sms-template-history-header.webp",
+            "headerRatio": 0.03229166666666667,
+            "sidebar": {
+              "path": "assets/marketing-sms-template-history-sidebar.webp",
+              "side": "right",
+              "ratio": 0.14375,
+              "background": "#ffffff"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Banners · List",
+        "views": [
+          {
+            "key": "mk_bl",
+            "device": "mon",
+            "coverKey": "mk_bl_content",
+            "image": "assets/marketing-banners-list.webp",
+            "header": "assets/marketing-banners-list-header.webp",
+            "headerRatio": 0.03229166666666667,
+            "sidebar": {
+              "path": "assets/marketing-banners-list-sidebar.webp",
+              "side": "right",
+              "ratio": 0.14479166666666668,
+              "background": "#f1f2f6"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Banners · Content",
+        "views": [
+          {
+            "key": "mk_bs",
+            "device": "mon",
+            "coverKey": "mk_bs_content",
+            "image": "assets/marketing-banner-content.webp",
+            "header": "assets/marketing-sms-list-header.webp",
+            "headerRatio": 0.03229166666666667,
+            "sidebar": {
+              "path": "assets/marketing-banner-content-sidebar.webp",
+              "side": "right",
+              "ratio": 0.14479166666666668,
+              "background": "#f1f2f6"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Discounts · List",
+        "views": [
+          {
+            "key": "mk_dl",
+            "device": "mon",
+            "coverKey": "mk_dl_content",
+            "image": "assets/marketing-discounts-list.webp",
+            "header": "assets/marketing-discounts-list-header.webp",
+            "headerRatio": 0.03229166666666667,
+            "sidebar": {
+              "path": "assets/marketing-discounts-list-sidebar.webp",
+              "side": "right",
+              "ratio": 0.14479166666666668,
+              "background": "#ffffff"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Discounts · Details",
+        "views": [
+          {
+            "key": "mk_dd",
+            "device": "mon",
+            "coverKey": "mk_dd_content",
+            "image": "assets/marketing-discount-details.webp",
+            "header": "assets/marketing-discount-details-header.webp",
+            "headerRatio": 0.03229166666666667,
+            "sidebar": {
+              "path": "assets/marketing-discount-details-sidebar.webp",
+              "side": "right",
+              "ratio": 0.14375,
+              "background": "#fdffff"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Codecrushdojo",
+    "company": "Nodemon",
+    "tags": [
+      "Education"
+    ],
+    "status": "International",
+    "metadata": "Nodemon · B2B education · Landing page, student panel and admin panel",
+    "description": "A responsive coding bootcamp platform with a public website, a student workspace, and an admin panel for running training programs.",
+    "paragraphs": [
+      "I designed an admin workspace for managing courses, billing, support tickets, and student records. The homework review view brings submissions, attachments, audio, and grading into one workflow.",
+      "The student workspace supports structured coursework, progress tracking, and assignments with rich text, links, and files. The landing page introduces the training program and its community."
+    ],
+    "covers": {
+      "desktop": {
+        "key": "cd_land_d",
+        "image": "assets/codecrushdojo-desktop-cover.webp"
+      },
+      "mobile": {
+        "key": "cd_land_m",
+        "image": "assets/codecrushdojo-mobile-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Admin · Dashboard",
+        "views": [
+          {
+            "key": "cd_dash",
+            "device": "mon",
+            "coverKey": "cd_dash",
+            "image": "assets/codecrushdojo-admin-dashboard.webp",
+            "header": "assets/codecrushdojo-admin-dashboard-header.webp",
+            "headerRatio": 0.075,
+            "sidebar": {
+              "path": "assets/codecrushdojo-admin-dashboard-sidebar.webp",
+              "side": "left",
+              "ratio": 0.18020833333333333,
+              "background": "#fefefe"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Admin · Homework review",
+        "views": [
+          {
+            "key": "cd_hw",
+            "device": "mon",
+            "coverKey": "cd_hw",
+            "image": "assets/codecrushdojo-homework-review.webp",
+            "header": "assets/codecrushdojo-homework-review-header.webp",
+            "headerRatio": 0.075,
+            "sidebar": {
+              "path": "assets/codecrushdojo-homework-review-sidebar.webp",
+              "side": "left",
+              "ratio": 0.18020833333333333,
+              "background": "#efefef"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Student · My programs",
+        "views": [
+          {
+            "key": "cd_prog",
+            "device": "mon",
+            "coverKey": "cd_prog",
+            "image": "assets/codecrushdojo-student-programs.webp",
+            "header": "assets/codecrushdojo-student-programs-header.webp",
+            "headerRatio": 0.078125,
+            "sidebar": {
+              "path": "assets/codecrushdojo-student-programs-sidebar.webp",
+              "side": "left",
+              "ratio": 0.18020833333333333,
+              "background": "#ffffff"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Student · My homework",
+        "views": [
+          {
+            "key": "cd_myhw",
+            "device": "mon",
+            "coverKey": "cd_myhw",
+            "image": "assets/codecrushdojo-student-homework.webp",
+            "header": "assets/codecrushdojo-student-homework-header.webp",
+            "headerRatio": 0.078125,
+            "sidebar": {
+              "path": "assets/codecrushdojo-student-homework-sidebar.webp",
+              "side": "left",
+              "ratio": 0.18020833333333333,
+              "background": "#ffffff"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Landing · Desktop",
+        "views": [
+          {
+            "key": "cd_land_d",
+            "device": "mon",
+            "coverKey": "cd_land_d_body",
+            "image": "assets/codecrushdojo-desktop-landing.webp",
+            "header": "assets/codecrushdojo-desktop-landing-header.webp",
+            "headerRatio": 0.10729166666666666
+          }
+        ]
+      },
+      {
+        "title": "Landing · Mobile, dark",
+        "views": [
+          {
+            "key": "cd_land_m",
+            "device": "ph",
+            "coverKey": "cd_land_m_body",
+            "image": "assets/codecrushdojo-mobile-landing.webp",
+            "header": "assets/codecrushdojo-mobile-landing-header.webp",
+            "headerRatio": 0.14772727272727273
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "TipOp",
+    "company": "Nodemon",
+    "tags": [
+      "Crypto",
+      "Fintech"
+    ],
+    "status": "International",
+    "metadata": "Nodemon · B2C fintech · Responsive web and platform dashboards",
+    "description": "A responsive web platform for using automated crypto trading strategies, tracking their performance, and reviewing investment reports.",
+    "paragraphs": [
+      "I designed the public site and account-facing dashboards. The discovery screens present strategy performance, win rate, and creator information so traders can compare options before subscribing.",
+      "Account views show how subscribed strategies are performing and bring investment information into the same workspace."
+    ],
+    "covers": {
+      "desktop": {
+        "key": "tp_land_d",
+        "image": "assets/tipop-desktop-cover.webp"
+      },
+      "mobile": {
+        "key": "tp_land_m",
+        "image": "assets/tipop-mobile-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Dashboard",
+        "views": [
+          {
+            "key": "tp_dash",
+            "device": "mon",
+            "coverKey": "tp_dash",
+            "image": "assets/tipop-dashboard.webp",
+            "header": "assets/tipop-dashboard-header.webp",
+            "headerRatio": 0.078125,
+            "sidebar": {
+              "path": "assets/tipop-dashboard-sidebar.webp",
+              "side": "left",
+              "ratio": 0.18020833333333333,
+              "background": "#185b64"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Signalers · Night mode",
+        "views": [
+          {
+            "key": "tp_sig",
+            "device": "mon",
+            "coverKey": "tp_sig",
+            "image": "assets/tipop-signalers-night.webp",
+            "header": "assets/tipop-signalers-night-header.webp",
+            "headerRatio": 0.08645833333333333,
+            "sidebar": {
+              "path": "assets/tipop-signalers-night-sidebar.webp",
+              "side": "left",
+              "ratio": 0.18020833333333333,
+              "background": "#02333b"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Subscribing to a signaler",
+        "views": [
+          {
+            "key": "tp_sub",
+            "device": "mon",
+            "coverKey": "tp_sub",
+            "image": "assets/tipop-signaler-subscription.webp"
+          }
+        ]
+      },
+      {
+        "title": "Landing · Desktop",
+        "views": [
+          {
+            "key": "tp_land_d",
+            "device": "mon",
+            "coverKey": "tp_land_d_body",
+            "image": "assets/tipop-desktop-landing.webp",
+            "header": "assets/tipop-desktop-landing-header.webp",
+            "headerRatio": 0.08541666666666667
+          }
+        ]
+      },
+      {
+        "title": "Landing · Mobile",
+        "views": [
+          {
+            "key": "tp_land_m",
+            "device": "ph",
+            "coverKey": "tp_land_m_body",
+            "image": "assets/tipop-mobile-landing.webp",
+            "header": "assets/tipop-mobile-landing-header.webp",
+            "headerRatio": 0.2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Quiz",
+    "company": "Nodemon",
+    "tags": [
+      "Gaming",
+      "Education"
+    ],
+    "status": "Mobile game",
+    "metadata": "Nodemon · B2C education · Mobile game",
+    "description": "A mobile learning game that helps students practise curriculum topics through quizzes and prepare for Iran’s university entrance exam.",
+    "paragraphs": [
+      "I designed the selection flow around grade, academic track, and subject so students can choose relevant assessments.",
+      "The project brief also covers progress tracking and multiple assessment types. The screens shown here focus on topic selection, timed questions, and recent matches."
+    ],
+    "covers": {
+      "mobile": {
+        "key": "quiz-home",
+        "image": "assets/quiz-mobile-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Home and recent matches",
+        "views": [
+          {
+            "key": "quiz-home",
+            "device": "ph",
+            "coverKey": "quiz-home",
+            "image": "assets/quiz-home.webp",
+            "header": "assets/quiz-home-header.webp",
+            "headerRatio": 0.16136363636363638
+          }
+        ]
+      },
+      {
+        "title": "Grade, track, and subject selection",
+        "views": [
+          {
+            "key": "quiz-subject-selection",
+            "device": "ph",
+            "coverKey": "quiz-subject-selection",
+            "image": "assets/quiz-subject-selection.webp",
+            "header": "assets/quiz-subject-selection-header.webp",
+            "headerRatio": 0.16590909090909092
+          }
+        ]
+      },
+      {
+        "title": "Timed practice question",
+        "views": [
+          {
+            "key": "quiz-question",
+            "device": "ph",
+            "coverKey": "quiz-question",
+            "image": "assets/quiz-question.webp",
+            "header": "assets/quiz-question-header.webp",
+            "headerRatio": 0.15454545454545454
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Stock Market Simulator",
+    "company": "Nodemon",
+    "tags": [
+      "Gaming",
+      "Fintech"
+    ],
+    "status": "Mobile game",
+    "metadata": "Nodemon · B2C fintech · Mobile game",
+    "description": "A mobile simulation for beginners to practise stock and crypto trading with virtual capital.",
+    "paragraphs": [
+      "I designed the trading hub around cash, owned assets, and the next available action. The marketplace screens help players compare listed items and prices before selecting an item.",
+      "The leaderboard shows percentage gains and lets players compare simulated performance."
+    ],
+    "covers": {
+      "mobile": {
+        "key": "simulator-trading-hub",
+        "image": "assets/stock-market-simulator-mobile-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Trading hub",
+        "views": [
+          {
+            "key": "simulator-trading-hub",
+            "device": "ph",
+            "coverKey": "simulator-trading-hub",
+            "image": "assets/simulator-trading-hub.webp",
+            "header": "assets/simulator-trading-hub-header.webp",
+            "headerRatio": 0.22045454545454546
+          }
+        ]
+      },
+      {
+        "title": "Public marketplace",
+        "views": [
+          {
+            "key": "simulator-marketplace",
+            "device": "ph",
+            "coverKey": "simulator-marketplace",
+            "image": "assets/simulator-marketplace.webp",
+            "header": "assets/simulator-marketplace-header.webp",
+            "headerRatio": 0.22045454545454546
+          }
+        ]
+      },
+      {
+        "title": "Leaderboard",
+        "views": [
+          {
+            "key": "simulator-leaderboard",
+            "device": "ph",
+            "coverKey": "simulator-leaderboard",
+            "image": "assets/simulator-leaderboard.webp",
+            "header": "assets/simulator-leaderboard-header.webp",
+            "headerRatio": 0.22045454545454546
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Privitamin",
+    "company": "Nodemon",
+    "tags": [
+      "Healthcare",
+      "SaaS"
+    ],
+    "status": "Healthcare SaaS",
+    "metadata": "Nodemon · B2C wellness · Responsive website, user panel and admin panel",
+    "description": "A wellness service that offers personalized supplement recommendations, with account tools for customers and a workspace for staff.",
+    "paragraphs": [
+      "I designed the responsive About Us page to introduce the supplement service and its personalized recommendations. Customer billing screens bring plan details, expiry dates, and payment status together.",
+      "I organized the staff workspace around client records and support requests. The screens shown include diagnosis history and a ticket list with priority, department, and status."
+    ],
+    "covers": {
+      "desktop": {
+        "key": "priv_landing_d",
+        "image": "assets/privitamin-desktop-cover.webp"
+      },
+      "mobile": {
+        "key": "priv_landing_m",
+        "image": "assets/privitamin-mobile-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Public website · About Us",
+        "views": [
+          {
+            "key": "priv_landing_d",
+            "device": "mon",
+            "coverKey": "priv_landing_d_content",
+            "image": "assets/privitamin-desktop-about.webp",
+            "header": "assets/privitamin-desktop-about-header.webp",
+            "headerRatio": 0.07708333333333334
+          }
+        ]
+      },
+      {
+        "title": "About Us",
+        "views": [
+          {
+            "key": "priv_landing_m",
+            "device": "ph",
+            "coverKey": "priv_landing_m_content",
+            "image": "assets/privitamin-mobile-about.webp",
+            "header": "assets/privitamin-mobile-about-header.webp",
+            "headerRatio": 0.17272727272727273
+          }
+        ]
+      },
+      {
+        "title": "User panel · Billing and subscriptions",
+        "views": [
+          {
+            "key": "priv_billing_d",
+            "device": "mon",
+            "coverKey": "priv_billing_d",
+            "image": "assets/privitamin-desktop-billing.webp",
+            "header": "assets/privitamin-desktop-billing-header.webp",
+            "headerRatio": 0.071875,
+            "sidebar": {
+              "path": "assets/privitamin-desktop-billing-sidebar.webp",
+              "side": "left",
+              "ratio": 0.18125,
+              "background": "#fef8f1"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Billing",
+        "views": [
+          {
+            "key": "priv_billing_m",
+            "device": "ph",
+            "coverKey": "priv_billing_m_content",
+            "image": "assets/privitamin-mobile-billing.webp",
+            "header": "assets/privitamin-mobile-billing-header.webp",
+            "headerRatio": 0.1340909090909091
+          }
+        ]
+      },
+      {
+        "title": "Admin panel · Client diagnosis history",
+        "views": [
+          {
+            "key": "priv_diagnosis",
+            "device": "mon",
+            "coverKey": "priv_diagnosis",
+            "image": "assets/privitamin-client-diagnosis.webp",
+            "header": "assets/privitamin-client-diagnosis-header.webp",
+            "headerRatio": 0.071875,
+            "sidebar": {
+              "path": "assets/privitamin-client-diagnosis-sidebar.webp",
+              "side": "left",
+              "ratio": 0.18125,
+              "background": "#fef8f1"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Admin panel · Support tickets",
+        "views": [
+          {
+            "key": "priv_tickets",
+            "device": "mon",
+            "coverKey": "priv_tickets",
+            "image": "assets/privitamin-support-tickets.webp",
+            "header": "assets/privitamin-support-tickets-header.webp",
+            "headerRatio": 0.071875,
+            "sidebar": {
+              "path": "assets/privitamin-support-tickets-sidebar.webp",
+              "side": "left",
+              "ratio": 0.18125,
+              "background": "#fef8f1"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Perla",
+    "company": "Nodemon",
+    "tags": [
+      "Healthcare",
+      "SaaS"
+    ],
+    "status": "Healthcare SaaS",
+    "metadata": "Nodemon · Public website, user workspace and administration",
+    "description": "A healthcare operations workspace for organizing documents and monitoring work across locations.",
+    "paragraphs": [
+      "I designed the landing page and document workspace. Location-based folders, search, favorites, and filters help teams navigate the same hierarchy across grid and list views.",
+      "The list view makes deadlines, assigned users, and document counts comparable. The interface also exposes navigation to the administrative areas for locations, users, billing, and account details."
+    ],
+    "covers": {
+      "desktop": {
+        "key": "perla_landing",
+        "image": "assets/perla-desktop-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Landing page",
+        "views": [
+          {
+            "key": "perla_landing",
+            "device": "mon",
+            "coverKey": "perla_landing_content",
+            "image": "assets/perla-landing.webp",
+            "header": "assets/perla-landing-header.webp",
+            "headerRatio": 0.13541666666666666
+          }
+        ]
+      },
+      {
+        "title": "User workspace · Documents grid",
+        "views": [
+          {
+            "key": "perla_grid",
+            "device": "mon",
+            "coverKey": "perla_grid",
+            "image": "assets/perla-documents-grid.webp",
+            "header": "assets/perla-documents-grid-header.webp",
+            "headerRatio": 0.046875,
+            "sidebar": {
+              "path": "assets/perla-documents-grid-sidebar.webp",
+              "side": "left",
+              "ratio": 0.18125,
+              "background": "#f6f6f6"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Documents list · Admin Console navigation",
+        "views": [
+          {
+            "key": "perla_list",
+            "device": "mon",
+            "coverKey": "perla_list",
+            "image": "assets/perla-documents-list.webp",
+            "header": "assets/perla-documents-list-header.webp",
+            "headerRatio": 0.046875,
+            "sidebar": {
+              "path": "assets/perla-documents-list-sidebar.webp",
+              "side": "left",
+              "ratio": 0.18125,
+              "background": "#f6f6f6"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Intrapa",
+    "company": "Nodemon",
+    "tags": [
+      "Healthcare",
+      "SaaS"
+    ],
+    "status": "Healthcare SaaS",
+    "metadata": "Nodemon · B2B healthcare · Responsive web",
+    "description": "A responsive healthcare service for finding doctors and booking appointments based on availability.",
+    "paragraphs": [
+      "I designed the public landing page for a service that helps patients find a doctor and check availability before booking. The product brief also describes easing appointment coordination for clinicians.",
+      "The provider account screens shown here cover payment methods, billing history, password changes, and two-step verification."
+    ],
+    "covers": {
+      "desktop": {
+        "key": "intrapa_landing",
+        "image": "assets/intrapa-desktop-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Landing page",
+        "views": [
+          {
+            "key": "intrapa_landing",
+            "device": "mon",
+            "coverKey": "intrapa_landing_content",
+            "image": "assets/intrapa-landing.webp",
+            "header": "assets/intrapa-landing-header.webp",
+            "headerRatio": 0.075
+          }
+        ]
+      },
+      {
+        "title": "Physician panel · Profile and security",
+        "views": [
+          {
+            "key": "intrapa_profile",
+            "device": "mon",
+            "coverKey": "intrapa_profile",
+            "image": "assets/intrapa-profile.webp",
+            "header": "assets/intrapa-profile-header.webp",
+            "headerRatio": 0.06458333333333334,
+            "sidebar": {
+              "path": "assets/intrapa-profile-sidebar.webp",
+              "side": "left",
+              "ratio": 0.18125,
+              "background": "#008b8c"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Physician panel · Payments and billing administration",
+        "views": [
+          {
+            "key": "intrapa_payment",
+            "device": "mon",
+            "coverKey": "intrapa_payment",
+            "image": "assets/intrapa-payment.webp",
+            "header": "assets/intrapa-payment-header.webp",
+            "headerRatio": 0.06458333333333334,
+            "sidebar": {
+              "path": "assets/intrapa-payment-sidebar.webp",
+              "side": "left",
+              "ratio": 0.18125,
+              "background": "#008b8c"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Hiro — AI Hiring",
+    "company": "Nodemon",
+    "tags": [
+      "SaaS",
+      "Admin & AI"
+    ],
+    "status": "Recruitment platform",
+    "metadata": "Nodemon · Recruiting marketplace · Responsive website, applicant experience and employer admin panel",
+    "description": "A recruiting marketplace that connects employers and job seekers, with AI-assisted résumé review and structured online interviews.",
+    "paragraphs": [
+      "I designed separate paths into the product for employers and applicants. The employer site introduces the hiring workflow, and the applicant site explains how to take part.",
+      "The employer panel brings applicant search, filters, roles, and interview status together. AI-assisted résumé review is part of the product brief.",
+      "I designed an applicant assessment and an AI-led online interview. The interview screens separate the current question, session controls, and time-limit feedback."
+    ],
+    "covers": {
+      "desktop": {
+        "key": "hiro_employer_landing",
+        "image": "assets/hiro-ai-hiring-desktop-cover.webp"
+      },
+      "mobile": {
+        "key": "hiro_mobile_landing",
+        "image": "assets/hiro-ai-hiring-mobile-cover.webp"
+      }
+    },
+    "screens": [
+      {
+        "title": "Employer landing page",
+        "views": [
+          {
+            "key": "hiro_employer_landing",
+            "device": "mon",
+            "coverKey": "hiro_employer_landing",
+            "image": "assets/hiro-employer-landing.webp",
+            "header": "assets/hiro-employer-landing-header.webp",
+            "headerRatio": 0.075
+          },
+          {
+            "key": "hiro_mobile_landing",
+            "device": "ph",
+            "coverKey": "hiro_mobile_landing",
+            "image": "assets/hiro-mobile-landing.webp",
+            "header": "assets/hiro-mobile-landing-header.webp",
+            "headerRatio": 0.20454545454545456
+          }
+        ]
+      },
+      {
+        "title": "Applicant landing page",
+        "views": [
+          {
+            "key": "hiro_candidate_landing",
+            "device": "mon",
+            "coverKey": "hiro_candidate_landing",
+            "image": "assets/hiro-candidate-landing.webp",
+            "header": "assets/hiro-candidate-landing-header.webp",
+            "headerRatio": 0.08541666666666667
+          }
+        ]
+      },
+      {
+        "title": "Admin panel · Applicants",
+        "views": [
+          {
+            "key": "hiro_applicants",
+            "device": "mon",
+            "coverKey": "hiro_applicants",
+            "image": "assets/hiro-applicants.webp",
+            "header": "assets/hiro-applicants-header.webp",
+            "headerRatio": 0.08020833333333334,
+            "sidebar": {
+              "path": "assets/hiro-applicants-sidebar.webp",
+              "side": "left",
+              "ratio": 0.178125,
+              "background": "#082028"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Candidate assessment",
+        "views": [
+          {
+            "key": "hiro_questionnaire",
+            "device": "mon",
+            "coverKey": "hiro_questionnaire",
+            "image": "assets/hiro-questionnaire.webp",
+            "header": "assets/hiro-questionnaire-header.webp",
+            "headerRatio": 0.06979166666666667
+          }
+        ]
+      },
+      {
+        "title": "AI interview · Live session",
+        "views": [
+          {
+            "key": "hiro_interview",
+            "device": "mon",
+            "coverKey": "hiro_interview",
+            "image": "assets/hiro-interview.webp",
+            "header": "assets/hiro-interview-header.webp",
+            "headerRatio": 0.04375
+          }
+        ]
+      }
+    ]
+  }
+]
